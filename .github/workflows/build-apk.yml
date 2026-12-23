@@ -30,3 +30,6 @@ jobs:
         with:
           name: Apstar_AI_APK
           path: bin/*.apk
+        with:
+          name: Apstar_AI_APK
+          path: bin/*.apk
