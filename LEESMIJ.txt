@@ -1,0 +1,21 @@
+APSTAR APK - STAPPEN BRO
+1. Ga naar github.com, maak gratis account als je die nog niet hebt
+2. Rechtsboven + > New repository > naam: Apstar-AI > Public > Create
+3. Klik 'uploading an existing file' en sleep ALLES uit deze zip erin
+   LET OP: map .github moet ook mee. Lukt dat niet via slepen?
+   Maak dan in GitHub: Add file > Create new file > typ: .github/workflows/build-apk.yml
+   en plak de inhoud van dat bestand erin.
+4. Commit changes
+5. Bovenin tab: Actions > Build Apstar APK > Run workflow > groene knop
+6. Wacht 10-20 min (eerste keer langzaam)
+7. Klik op de klaar-run > onderaan Artifacts: Apstar_AI_APK downloaden
+8. Uitpakken, .apk naar telefoon, installeren (toestaan onbekende apps)
+
+OP JE EIGEN PC MET WSL (alternatief):
+wsl --install -d Ubuntu  (in PowerShell als admin, herstart)
+In Ubuntu:
+sudo apt update && sudo apt install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+pip3 install --user buildozer cython==0.29.36
+cd /mnt/c/Users/JOUWNAAM/Downloads/Apstar_APK_Project
+buildozer android debug
+APK komt in bin/
